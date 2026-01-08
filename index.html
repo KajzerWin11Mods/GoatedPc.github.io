@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kajzer Tweaks</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="bg"></div>
+<div class="container">
+<h1>Kajzer Tweaks</h1>
+<p class="subtitle">Ultimate Windows 11 Optimization Platform</p>
+
+<div class="cards">
+<div class="card">
+<h2>Windows 11 Modifications</h2>
+<p>Download advanced Windows 11 mods, debloat, performance & visuals.</p>
+<a class="btn" href="https://mega.nz/folder/60BmmaTD#XUQzTl9E0j35YUyfeGxfFQ" target="_blank">Download ZIP</a>
+</div>
+
+<div class="card">
+<h2>Windows PowerShell Tweaks</h2>
+<p>Run Kajzer Tweaks directly from PowerShell.</p>
+<pre class="code">iwr -useb https://raw.githubusercontent.com/KajzerWin11Mods/Kajzer_Tweaks/refs/heads/main/Kajzer.ps1 | iex</pre>
+<button class="btn copy" onclick="copyCmd()">Copy Command</button>
+</div>
+</div>
+
+<footer>
+<span>Kajzer Tweaks © 2026</span>
+<span>Better than ChrisTitus</span>
+</footer>
+</div>
+
+<script>
+function copyCmd(){
+navigator.clipboard.writeText("iwr -useb https://raw.githubusercontent.com/KajzerWin11Mods/Kajzer_Tweaks/refs/heads/main/Kajzer.ps1 | iex");
+alert("Command copied!");
+}
+</script>
+</body>
+</html>
